@@ -1,0 +1,28 @@
+name: mushaf_app
+description: المصحف الشريف
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.2.3
+  path_provider: ^2.1.3
+  adhan: ^2.0.0+1
+  flutter_compass: ^0.8.0
+  audioplayers: ^6.1.0
+  wakelock_plus: ^1.2.8
+  flutter_local_notifications: ^19.5.0
+  timezone: ^0.10.1
+  qcf_quran_plus: 0.1.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - icon.png
